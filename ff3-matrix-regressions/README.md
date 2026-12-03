@@ -54,7 +54,7 @@ At the 5% significance level, a p-value below 0.05 leads to rejection of H₀.
 
 ## Contribution statement
 
-- **Analysis and implementation:** Sloane — [Specify who implemented data processing, model calculations, and integration].
-- **Testing and validation:** Sloane — [Specify who wrote and ran tests and checked results against Excel].
-- **Reporting and dashboard:** Sloane — [Specify who implemented exports, plots, and the dashboard].
+- **Analysis and implementation:** Sloane 
+- **Testing and validation:** Sloane 
+- **Reporting and dashboard:** Sloane 
 - **AI assistance:** See Appendix II of report 
